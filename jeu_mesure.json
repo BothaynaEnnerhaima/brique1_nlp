@@ -1,0 +1,1107 @@
+[
+ {
+  "id": "francais_01",
+  "langue": "francais",
+  "demande": "La connexion à la base de données échoue depuis ce matin."
+ },
+ {
+  "id": "darija_arabe_01",
+  "langue": "darija_arabe",
+  "demande": "قاعدة البيانات ما بغاتش تكونيكطا من الصباح."
+ },
+ {
+  "id": "darija_arabizi_01",
+  "langue": "darija_arabizi",
+  "demande": "la base de données ma bghatch tconnecta men sba7."
+ },
+ {
+  "id": "anglais_01",
+  "langue": "anglais",
+  "demande": "The database connection has been failing since this morning."
+ },
+ {
+  "id": "francais_02",
+  "langue": "francais",
+  "demande": "Peux-tu vérifier pourquoi le serveur est si lent ?"
+ },
+ {
+  "id": "darija_arabe_02",
+  "langue": "darija_arabe",
+  "demande": "واش تقدر تشوف علاش السيرفر تقيل بزاف؟"
+ },
+ {
+  "id": "darija_arabizi_02",
+  "langue": "darija_arabizi",
+  "demande": "wach t9der tchouf 3lach serveur t9il bzaf?"
+ },
+ {
+  "id": "anglais_02",
+  "langue": "anglais",
+  "demande": "Can you check why the server is so slow?"
+ },
+ {
+  "id": "francais_03",
+  "langue": "francais",
+  "demande": "J'ai oublié mon mot de passe et je ne peux plus entrer."
+ },
+ {
+  "id": "darija_arabe_03",
+  "langue": "darija_arabe",
+  "demande": "نسيت المودباس وما بقيتش نقدر ندخل."
+ },
+ {
+  "id": "darija_arabizi_03",
+  "langue": "darija_arabizi",
+  "demande": "nsit mot de passe w ma b9itch n9der ndkhel."
+ },
+ {
+  "id": "anglais_03",
+  "langue": "anglais",
+  "demande": "I forgot my password and I can no longer log in."
+ },
+ {
+  "id": "francais_04",
+  "langue": "francais",
+  "demande": "Le bouton d'envoi ne fait rien quand je clique dessus."
+ },
+ {
+  "id": "darija_arabe_04",
+  "langue": "darija_arabe",
+  "demande": "البوطونة ديال الإرسال ما كادير والو ملي كنكليكي عليها."
+ },
+ {
+  "id": "darija_arabizi_04",
+  "langue": "darija_arabizi",
+  "demande": "bouton dyal l'envoi ma kaydir walou mli kanclicki 3lih."
+ },
+ {
+  "id": "anglais_04",
+  "langue": "anglais",
+  "demande": "The send button does nothing when I click it."
+ },
+ {
+  "id": "francais_05",
+  "langue": "francais",
+  "demande": "Ajoute une validation pour les champs vides."
+ },
+ {
+  "id": "darija_arabe_05",
+  "langue": "darija_arabe",
+  "demande": "زيد التحقق على الخانات الخاويين."
+ },
+ {
+  "id": "darija_arabizi_05",
+  "langue": "darija_arabizi",
+  "demande": "zid validation 3la les champs khawyin."
+ },
+ {
+  "id": "anglais_05",
+  "langue": "anglais",
+  "demande": "Add validation for empty fields."
+ },
+ {
+  "id": "francais_06",
+  "langue": "francais",
+  "demande": "Cette erreur apparaît seulement sur mon ordinateur."
+ },
+ {
+  "id": "darija_arabe_06",
+  "langue": "darija_arabe",
+  "demande": "هاد الغلط كيبان غير فالبيسي ديالي."
+ },
+ {
+  "id": "darija_arabizi_06",
+  "langue": "darija_arabizi",
+  "demande": "had l'erreur katban ghir f pc dyali."
+ },
+ {
+  "id": "anglais_06",
+  "langue": "anglais",
+  "demande": "This error only appears on my computer."
+ },
+ {
+  "id": "francais_07",
+  "langue": "francais",
+  "demande": "Il faut sauvegarder le fichier avant de fermer."
+ },
+ {
+  "id": "darija_arabe_07",
+  "langue": "darija_arabe",
+  "demande": "خاصك تسجل الملف قبل ما تسد."
+ },
+ {
+  "id": "darija_arabizi_07",
+  "langue": "darija_arabizi",
+  "demande": "khassek tsauvegarder lfichier 9bel ma tsed."
+ },
+ {
+  "id": "anglais_07",
+  "langue": "anglais",
+  "demande": "You must save the file before closing."
+ },
+ {
+  "id": "francais_08",
+  "langue": "francais",
+  "demande": "Les tests passent en local mais échouent sur le dépôt."
+ },
+ {
+  "id": "darija_arabe_08",
+  "langue": "darija_arabe",
+  "demande": "الاختبارات كيدوزو عندي ولكن كيطيحو فالمستودع."
+ },
+ {
+  "id": "darija_arabizi_08",
+  "langue": "darija_arabizi",
+  "demande": "les tests kaydouzo 3ndi walakin kayti7o f repo."
+ },
+ {
+  "id": "anglais_08",
+  "langue": "anglais",
+  "demande": "The tests pass locally but fail on the repository."
+ },
+ {
+  "id": "francais_09",
+  "langue": "francais",
+  "demande": "Explique-moi cette boucle avec des mots simples."
+ },
+ {
+  "id": "darija_arabe_09",
+  "langue": "darija_arabe",
+  "demande": "شرح ليا هاد اللوب بكلام ساهل."
+ },
+ {
+  "id": "darija_arabizi_09",
+  "langue": "darija_arabizi",
+  "demande": "chre7 liya had la boucle b klam sahel."
+ },
+ {
+  "id": "anglais_09",
+  "langue": "anglais",
+  "demande": "Explain this loop to me in simple words."
+ },
+ {
+  "id": "francais_10",
+  "langue": "francais",
+  "demande": "Je veux trier les tickets du plus récent au plus ancien."
+ },
+ {
+  "id": "darija_arabe_10",
+  "langue": "darija_arabe",
+  "demande": "بغيت نرتب التذاكر من الجديد للقديم."
+ },
+ {
+  "id": "darija_arabizi_10",
+  "langue": "darija_arabizi",
+  "demande": "bghit nrteb les tickets men jdid l 9dim."
+ },
+ {
+  "id": "anglais_10",
+  "langue": "anglais",
+  "demande": "I want to sort the tickets from newest to oldest."
+ },
+ {
+  "id": "francais_11",
+  "langue": "francais",
+  "demande": "La page reste blanche après la mise à jour."
+ },
+ {
+  "id": "darija_arabe_11",
+  "langue": "darija_arabe",
+  "demande": "الصفحة بقات بيضا من بعد التحديث."
+ },
+ {
+  "id": "darija_arabizi_11",
+  "langue": "darija_arabizi",
+  "demande": "la page b9at bayda men be3d mise à jour."
+ },
+ {
+  "id": "anglais_11",
+  "langue": "anglais",
+  "demande": "The page stays blank after the update."
+ },
+ {
+  "id": "francais_12",
+  "langue": "francais",
+  "demande": "Qui a modifié ce code la semaine dernière ?"
+ },
+ {
+  "id": "darija_arabe_12",
+  "langue": "darija_arabe",
+  "demande": "شكون بدل هاد الكود السيمانة اللي فاتت؟"
+ },
+ {
+  "id": "darija_arabizi_12",
+  "langue": "darija_arabizi",
+  "demande": "chkoun beddel had lcode simana li fatet?"
+ },
+ {
+  "id": "anglais_12",
+  "langue": "anglais",
+  "demande": "Who changed this code last week?"
+ },
+ {
+  "id": "francais_13",
+  "langue": "francais",
+  "demande": "Supprime les doublons de la liste sans changer l'ordre."
+ },
+ {
+  "id": "darija_arabe_13",
+  "langue": "darija_arabe",
+  "demande": "مسح العناصر المعاودين من اللائحة بلا ما تبدل الترتيب."
+ },
+ {
+  "id": "darija_arabizi_13",
+  "langue": "darija_arabizi",
+  "demande": "mse7 doublons men liste bla ma tbeddel tartib."
+ },
+ {
+  "id": "anglais_13",
+  "langue": "anglais",
+  "demande": "Remove duplicates from the list without changing the order."
+ },
+ {
+  "id": "francais_14",
+  "langue": "francais",
+  "demande": "On doit livrer le projet avant vendredi soir."
+ },
+ {
+  "id": "darija_arabe_14",
+  "langue": "darija_arabe",
+  "demande": "خاصنا نسلمو المشروع قبل الجمعة فالعشية."
+ },
+ {
+  "id": "darija_arabizi_14",
+  "langue": "darija_arabizi",
+  "demande": "khassna nsalmo projet 9bel jem3a f l3chiya."
+ },
+ {
+  "id": "anglais_14",
+  "langue": "anglais",
+  "demande": "We have to deliver the project before Friday evening."
+ },
+ {
+  "id": "francais_15",
+  "langue": "francais",
+  "demande": "Envoie-moi le message d'erreur complet, s'il te plaît."
+ },
+ {
+  "id": "darija_arabe_15",
+  "langue": "darija_arabe",
+  "demande": "صيفط ليا الميساج ديال الغلط كامل عافاك."
+ },
+ {
+  "id": "darija_arabizi_15",
+  "langue": "darija_arabizi",
+  "demande": "sift liya message d'erreur kaml 3afak."
+ },
+ {
+  "id": "anglais_15",
+  "langue": "anglais",
+  "demande": "Please send me the full error message."
+ },
+ {
+  "id": "francais_16",
+  "langue": "francais",
+  "demande": "La recherche ne trouve pas les noms avec des accents."
+ },
+ {
+  "id": "darija_arabe_16",
+  "langue": "darija_arabe",
+  "demande": "البحث ما كيلقاش السميات اللي فيهم الأكسون."
+ },
+ {
+  "id": "darija_arabizi_16",
+  "langue": "darija_arabizi",
+  "demande": "la recherche ma katl9ach smiyat li fihom accents."
+ },
+ {
+  "id": "anglais_16",
+  "langue": "anglais",
+  "demande": "The search does not find names with accents."
+ },
+ {
+  "id": "francais_17",
+  "langue": "francais",
+  "demande": "Comment installer les dépendances sur une nouvelle machine ?"
+ },
+ {
+  "id": "darija_arabe_17",
+  "langue": "darija_arabe",
+  "demande": "كيفاش نثبت المكتبات فماشينة جديدة؟"
+ },
+ {
+  "id": "darija_arabizi_17",
+  "langue": "darija_arabizi",
+  "demande": "kifach ninstalli les dépendances f machine jdida?"
+ },
+ {
+  "id": "anglais_17",
+  "langue": "anglais",
+  "demande": "How do I install the dependencies on a new machine?"
+ },
+ {
+  "id": "francais_18",
+  "langue": "francais",
+  "demande": "Cette fonction est trop longue, découpe-la."
+ },
+ {
+  "id": "darija_arabe_18",
+  "langue": "darija_arabe",
+  "demande": "هاد الدالة طويلة بزاف، قسمها."
+ },
+ {
+  "id": "darija_arabizi_18",
+  "langue": "darija_arabizi",
+  "demande": "had fonction twila bzaf, 9ssemha."
+ },
+ {
+  "id": "anglais_18",
+  "langue": "anglais",
+  "demande": "This function is too long, split it up."
+ },
+ {
+  "id": "francais_19",
+  "langue": "francais",
+  "demande": "Le fichier de configuration est introuvable."
+ },
+ {
+  "id": "darija_arabe_19",
+  "langue": "darija_arabe",
+  "demande": "ملف الإعدادات ما لقيتوش."
+ },
+ {
+  "id": "darija_arabizi_19",
+  "langue": "darija_arabizi",
+  "demande": "fichier de configuration ma l9itouch."
+ },
+ {
+  "id": "anglais_19",
+  "langue": "anglais",
+  "demande": "The configuration file cannot be found."
+ },
+ {
+  "id": "francais_20",
+  "langue": "francais",
+  "demande": "Merci, maintenant tout marche très bien."
+ },
+ {
+  "id": "darija_arabe_20",
+  "langue": "darija_arabe",
+  "demande": "شكرا، دابا كلشي خدام مزيان."
+ },
+ {
+  "id": "darija_arabizi_20",
+  "langue": "darija_arabizi",
+  "demande": "chokran, daba kolchi khddam mzyan."
+ },
+ {
+  "id": "anglais_20",
+  "langue": "anglais",
+  "demande": "Thanks, now everything works very well."
+ },
+ {
+  "id": "francais_21",
+  "langue": "francais",
+  "demande": "Pourquoi la variable garde-t-elle l'ancienne valeur ?"
+ },
+ {
+  "id": "darija_arabe_21",
+  "langue": "darija_arabe",
+  "demande": "علاش المتغير باقي فيه القيمة القديمة؟"
+ },
+ {
+  "id": "darija_arabizi_21",
+  "langue": "darija_arabizi",
+  "demande": "3lach variable ba9i fiha l9ima l9dima?"
+ },
+ {
+  "id": "anglais_21",
+  "langue": "anglais",
+  "demande": "Why does the variable keep the old value?"
+ },
+ {
+  "id": "francais_22",
+  "langue": "francais",
+  "demande": "Crée un bouton pour exporter les résultats."
+ },
+ {
+  "id": "darija_arabe_22",
+  "langue": "darija_arabe",
+  "demande": "صاوب بوطونة باش نخرجو النتائج."
+ },
+ {
+  "id": "darija_arabizi_22",
+  "langue": "darija_arabizi",
+  "demande": "sawb bouton bach nkharjo les résultats."
+ },
+ {
+  "id": "anglais_22",
+  "langue": "anglais",
+  "demande": "Create a button to export the results."
+ },
+ {
+  "id": "francais_23",
+  "langue": "francais",
+  "demande": "Je ne comprends pas ce que renvoie cette requête."
+ },
+ {
+  "id": "darija_arabe_23",
+  "langue": "darija_arabe",
+  "demande": "ما فهمتش شنو كترجع هاد الريكيط."
+ },
+ {
+  "id": "darija_arabizi_23",
+  "langue": "darija_arabizi",
+  "demande": "ma fhemtch chno katrje3 had requête."
+ },
+ {
+  "id": "anglais_23",
+  "langue": "anglais",
+  "demande": "I don't understand what this query returns."
+ },
+ {
+  "id": "francais_24",
+  "langue": "francais",
+  "demande": "Vérifie que l'utilisateur est connecté avant de continuer."
+ },
+ {
+  "id": "darija_arabe_24",
+  "langue": "darija_arabe",
+  "demande": "تأكد بلي المستخدم داخل قبل ما تكمل."
+ },
+ {
+  "id": "darija_arabizi_24",
+  "langue": "darija_arabizi",
+  "demande": "t2eked belli l'utilisateur connecté 9bel ma tkemel."
+ },
+ {
+  "id": "anglais_24",
+  "langue": "anglais",
+  "demande": "Check that the user is logged in before continuing."
+ },
+ {
+  "id": "code_01",
+  "langue": "code_python",
+  "demande": "def moyenne(notes):\n    return sum(notes) / len(notes) if notes else 0"
+ },
+ {
+  "id": "code_02",
+  "langue": "code_python",
+  "demande": "for ligne in fichier:\n    print(ligne.strip())"
+ },
+ {
+  "id": "code_03",
+  "langue": "code_python",
+  "demande": "class Utilisateur:\n    def __init__(self, nom):\n        self.nom = nom"
+ },
+ {
+  "id": "code_04",
+  "langue": "code_python",
+  "demande": "with open(\"donnees.json\", encoding=\"utf-8\") as f:\n    donnees = json.load(f)"
+ },
+ {
+  "id": "code_05",
+  "langue": "code_python",
+  "demande": "pairs = [x for x in nombres if x % 2 == 0]"
+ },
+ {
+  "id": "code_06",
+  "langue": "code_python",
+  "demande": "try:\n    valeur = int(saisie)\nexcept ValueError:\n    valeur = None"
+ },
+ {
+  "id": "code_07",
+  "langue": "code_python",
+  "demande": "def est_palindrome(mot):\n    return mot == mot[::-1]"
+ },
+ {
+  "id": "code_08",
+  "langue": "code_python",
+  "demande": "index = {u.id: u for u in utilisateurs}"
+ },
+ {
+  "id": "code_09",
+  "langue": "code_python",
+  "demande": "while file_attente:\n    tache = file_attente.pop(0)\n    traiter(tache)"
+ },
+ {
+  "id": "code_10",
+  "langue": "code_python",
+  "demande": "def test_addition():\n    assert addition(2, 3) == 5"
+ },
+ {
+  "id": "francais_25",
+  "langue": "francais",
+  "demande": "Le paiement a été débité deux fois."
+ },
+ {
+  "id": "darija_arabe_25",
+  "langue": "darija_arabe",
+  "demande": "الخلاص تسحب جوج مرات."
+ },
+ {
+  "id": "darija_arabizi_25",
+  "langue": "darija_arabizi",
+  "demande": "lkhlas tsseb joj merrat."
+ },
+ {
+  "id": "anglais_25",
+  "langue": "anglais",
+  "demande": "The payment was charged twice."
+ },
+ {
+  "id": "francais_26",
+  "langue": "francais",
+  "demande": "Mon écran devient noir quand j'ouvre l'application."
+ },
+ {
+  "id": "darija_arabe_26",
+  "langue": "darija_arabe",
+  "demande": "الشاشة كتكحال ملي كنحل التطبيق."
+ },
+ {
+  "id": "darija_arabizi_26",
+  "langue": "darija_arabizi",
+  "demande": "l'écran kaykhel mli kan7el l'application."
+ },
+ {
+  "id": "anglais_26",
+  "langue": "anglais",
+  "demande": "My screen goes black when I open the app."
+ },
+ {
+  "id": "francais_27",
+  "langue": "francais",
+  "demande": "Ajoute un commentaire au-dessus de chaque fonction."
+ },
+ {
+  "id": "darija_arabe_27",
+  "langue": "darija_arabe",
+  "demande": "زيد تعليق فوق كل دالة."
+ },
+ {
+  "id": "darija_arabizi_27",
+  "langue": "darija_arabizi",
+  "demande": "zid commentaire fo9 kol fonction."
+ },
+ {
+  "id": "anglais_27",
+  "langue": "anglais",
+  "demande": "Add a comment above each function."
+ },
+ {
+  "id": "francais_28",
+  "langue": "francais",
+  "demande": "Le site fonctionne sur le téléphone mais pas sur la tablette."
+ },
+ {
+  "id": "darija_arabe_28",
+  "langue": "darija_arabe",
+  "demande": "الموقع خدام فالتيليفون وما خدامش فالتابليت."
+ },
+ {
+  "id": "darija_arabizi_28",
+  "langue": "darija_arabizi",
+  "demande": "site khddam f telephone w ma khddamch f tablette."
+ },
+ {
+  "id": "anglais_28",
+  "langue": "anglais",
+  "demande": "The site works on the phone but not on the tablet."
+ },
+ {
+  "id": "francais_29",
+  "langue": "francais",
+  "demande": "Pouvez-vous réinitialiser mon compte ?"
+ },
+ {
+  "id": "darija_arabe_29",
+  "langue": "darija_arabe",
+  "demande": "واش تقدرو تعاودو لي الكونط ديالي؟"
+ },
+ {
+  "id": "darija_arabizi_29",
+  "langue": "darija_arabizi",
+  "demande": "wach t9dro t3awdo liya compte dyali?"
+ },
+ {
+  "id": "anglais_29",
+  "langue": "anglais",
+  "demande": "Can you reset my account?"
+ },
+ {
+  "id": "francais_30",
+  "langue": "francais",
+  "demande": "La date affichée est fausse d'une journée."
+ },
+ {
+  "id": "darija_arabe_30",
+  "langue": "darija_arabe",
+  "demande": "التاريخ اللي باين غالط بنهار."
+ },
+ {
+  "id": "darija_arabizi_30",
+  "langue": "darija_arabizi",
+  "demande": "la date li bayna ghalta b nhar."
+ },
+ {
+  "id": "anglais_30",
+  "langue": "anglais",
+  "demande": "The displayed date is off by one day."
+ },
+ {
+  "id": "francais_31",
+  "langue": "francais",
+  "demande": "Comment revenir à la version précédente ?"
+ },
+ {
+  "id": "darija_arabe_31",
+  "langue": "darija_arabe",
+  "demande": "كيفاش نرجع للنسخة اللي قبل؟"
+ },
+ {
+  "id": "darija_arabizi_31",
+  "langue": "darija_arabizi",
+  "demande": "kifach nrje3 l version li 9bel?"
+ },
+ {
+  "id": "anglais_31",
+  "langue": "anglais",
+  "demande": "How do I go back to the previous version?"
+ },
+ {
+  "id": "francais_32",
+  "langue": "francais",
+  "demande": "Ce fichier est trop gros pour être envoyé."
+ },
+ {
+  "id": "darija_arabe_32",
+  "langue": "darija_arabe",
+  "demande": "هاد الملف كبير بزاف باش يتصيفط."
+ },
+ {
+  "id": "darija_arabizi_32",
+  "langue": "darija_arabizi",
+  "demande": "had lfichier kbir bzaf bach ytsift."
+ },
+ {
+  "id": "anglais_32",
+  "langue": "anglais",
+  "demande": "This file is too large to be sent."
+ },
+ {
+  "id": "francais_33",
+  "langue": "francais",
+  "demande": "Change la couleur du titre en bleu."
+ },
+ {
+  "id": "darija_arabe_33",
+  "langue": "darija_arabe",
+  "demande": "بدل اللون ديال العنوان للزرق."
+ },
+ {
+  "id": "darija_arabizi_33",
+  "langue": "darija_arabizi",
+  "demande": "beddel loun dyal titre l zre9."
+ },
+ {
+  "id": "anglais_33",
+  "langue": "anglais",
+  "demande": "Change the title color to blue."
+ },
+ {
+  "id": "francais_34",
+  "langue": "francais",
+  "demande": "Le serveur redémarre tout seul chaque nuit."
+ },
+ {
+  "id": "darija_arabe_34",
+  "langue": "darija_arabe",
+  "demande": "السيرفر كيعاود يشعل بوحدو كل ليلة."
+ },
+ {
+  "id": "darija_arabizi_34",
+  "langue": "darija_arabizi",
+  "demande": "serveur kay3awed ych3el bo7do kol lila."
+ },
+ {
+  "id": "anglais_34",
+  "langue": "anglais",
+  "demande": "The server restarts by itself every night."
+ },
+ {
+  "id": "francais_35",
+  "langue": "francais",
+  "demande": "Je n'arrive pas à télécharger la facture."
+ },
+ {
+  "id": "darija_arabe_35",
+  "langue": "darija_arabe",
+  "demande": "ما قدرتش نتيليشارجي الفاتورة."
+ },
+ {
+  "id": "darija_arabizi_35",
+  "langue": "darija_arabizi",
+  "demande": "ma 9dertch ntéléchargi la facture."
+ },
+ {
+  "id": "anglais_35",
+  "langue": "anglais",
+  "demande": "I can't download the invoice."
+ },
+ {
+  "id": "francais_36",
+  "langue": "francais",
+  "demande": "Écris un exemple simple pour montrer comment ça marche."
+ },
+ {
+  "id": "darija_arabe_36",
+  "langue": "darija_arabe",
+  "demande": "كتب مثال ساهل باش تبين كيفاش خدامة."
+ },
+ {
+  "id": "darija_arabizi_36",
+  "langue": "darija_arabizi",
+  "demande": "kteb mital sahel bach tbeyen kifach khddama."
+ },
+ {
+  "id": "anglais_36",
+  "langue": "anglais",
+  "demande": "Write a simple example to show how it works."
+ },
+ {
+  "id": "francais_37",
+  "langue": "francais",
+  "demande": "La liste des clients est vide alors qu'elle ne devrait pas l'être."
+ },
+ {
+  "id": "darija_arabe_37",
+  "langue": "darija_arabe",
+  "demande": "لائحة الزبناء خاوية وهي ما خاصهاش تكون هكا."
+ },
+ {
+  "id": "darija_arabizi_37",
+  "langue": "darija_arabizi",
+  "demande": "liste dyal clients khawya w makhashach tkoun haka."
+ },
+ {
+  "id": "anglais_37",
+  "langue": "anglais",
+  "demande": "The customer list is empty when it should not be."
+ },
+ {
+  "id": "francais_38",
+  "langue": "francais",
+  "demande": "On se retrouve demain matin pour en parler."
+ },
+ {
+  "id": "darija_arabe_38",
+  "langue": "darija_arabe",
+  "demande": "نتلاقاو غدا فالصباح باش نهضرو فيها."
+ },
+ {
+  "id": "darija_arabizi_38",
+  "langue": "darija_arabizi",
+  "demande": "ntla9aw ghedda f sba7 bach nhedro fiha."
+ },
+ {
+  "id": "anglais_38",
+  "langue": "anglais",
+  "demande": "Let's meet tomorrow morning to talk about it."
+ },
+ {
+  "id": "francais_39",
+  "langue": "francais",
+  "demande": "Le mot de passe doit contenir au moins huit caractères."
+ },
+ {
+  "id": "darija_arabe_39",
+  "langue": "darija_arabe",
+  "demande": "المودباس خاصو يكون فيه على الأقل تمنية ديال الحروف."
+ },
+ {
+  "id": "darija_arabizi_39",
+  "langue": "darija_arabizi",
+  "demande": "mot de passe khasso ykoun fih 3la l'a9al tmnya dyal l7ourouf."
+ },
+ {
+  "id": "anglais_39",
+  "langue": "anglais",
+  "demande": "The password must contain at least eight characters."
+ },
+ {
+  "id": "francais_40",
+  "langue": "francais",
+  "demande": "Peux-tu renommer cette variable pour qu'elle soit plus claire ?"
+ },
+ {
+  "id": "darija_arabe_40",
+  "langue": "darija_arabe",
+  "demande": "واش تقدر تبدل سمية هاد المتغير باش تكون واضحة؟"
+ },
+ {
+  "id": "darija_arabizi_40",
+  "langue": "darija_arabizi",
+  "demande": "wach t9der tbeddel smiya dyal had variable bach tkoun wad7a?"
+ },
+ {
+  "id": "anglais_40",
+  "langue": "anglais",
+  "demande": "Can you rename this variable to make it clearer?"
+ },
+ {
+  "id": "francais_41",
+  "langue": "francais",
+  "demande": "La notification arrive avec plusieurs heures de retard."
+ },
+ {
+  "id": "darija_arabe_41",
+  "langue": "darija_arabe",
+  "demande": "الإشعار كيوصل معطل بشحال من ساعة."
+ },
+ {
+  "id": "darija_arabizi_41",
+  "langue": "darija_arabizi",
+  "demande": "notification katwsel m3etla b ch7al men sa3a."
+ },
+ {
+  "id": "anglais_41",
+  "langue": "anglais",
+  "demande": "The notification arrives several hours late."
+ },
+ {
+  "id": "francais_42",
+  "langue": "francais",
+  "demande": "J'ai déjà essayé de redémarrer, sans résultat."
+ },
+ {
+  "id": "darija_arabe_42",
+  "langue": "darija_arabe",
+  "demande": "جربت نعاود نشعل وما كاين والو."
+ },
+ {
+  "id": "darija_arabizi_42",
+  "langue": "darija_arabizi",
+  "demande": "jerrebt n3awed nch3el w ma kayn walou."
+ },
+ {
+  "id": "anglais_42",
+  "langue": "anglais",
+  "demande": "I already tried restarting, with no result."
+ },
+ {
+  "id": "francais_43",
+  "langue": "francais",
+  "demande": "Montre-moi les dernières lignes du journal."
+ },
+ {
+  "id": "darija_arabe_43",
+  "langue": "darija_arabe",
+  "demande": "وريني السطورا الأخرين ديال اللوغ."
+ },
+ {
+  "id": "darija_arabizi_43",
+  "langue": "darija_arabizi",
+  "demande": "werrini ster lkhrin dyal log."
+ },
+ {
+  "id": "anglais_43",
+  "langue": "anglais",
+  "demande": "Show me the last lines of the log."
+ },
+ {
+  "id": "francais_44",
+  "langue": "francais",
+  "demande": "Il manque une parenthèse à la fin de la ligne."
+ },
+ {
+  "id": "darija_arabe_44",
+  "langue": "darija_arabe",
+  "demande": "ناقصة قوس فالأخر ديال السطر."
+ },
+ {
+  "id": "darija_arabizi_44",
+  "langue": "darija_arabizi",
+  "demande": "na9es 9ous f lakher dyal ster."
+ },
+ {
+  "id": "anglais_44",
+  "langue": "anglais",
+  "demande": "A parenthesis is missing at the end of the line."
+ },
+ {
+  "id": "francais_45",
+  "langue": "francais",
+  "demande": "Nous voulons ajouter la langue arabe à l'interface."
+ },
+ {
+  "id": "darija_arabe_45",
+  "langue": "darija_arabe",
+  "demande": "بغينا نزيدو اللغة العربية للواجهة."
+ },
+ {
+  "id": "darija_arabizi_45",
+  "langue": "darija_arabizi",
+  "demande": "bghina nzido l3arbiya l'interface."
+ },
+ {
+  "id": "anglais_45",
+  "langue": "anglais",
+  "demande": "We want to add the Arabic language to the interface."
+ },
+ {
+  "id": "francais_46",
+  "langue": "francais",
+  "demande": "Le formulaire se vide quand la page est actualisée."
+ },
+ {
+  "id": "darija_arabe_46",
+  "langue": "darija_arabe",
+  "demande": "الفورمولير كيخوا ملي كتحدث الصفحة."
+ },
+ {
+  "id": "darija_arabizi_46",
+  "langue": "darija_arabizi",
+  "demande": "formulaire kaykhwa mli katactualisi la page."
+ },
+ {
+  "id": "anglais_46",
+  "langue": "anglais",
+  "demande": "The form is cleared when the page is refreshed."
+ },
+ {
+  "id": "francais_47",
+  "langue": "francais",
+  "demande": "Combien de temps prend cette opération ?"
+ },
+ {
+  "id": "darija_arabe_47",
+  "langue": "darija_arabe",
+  "demande": "شحال ديال الوقت كتاخد هاد العملية؟"
+ },
+ {
+  "id": "darija_arabizi_47",
+  "langue": "darija_arabizi",
+  "demande": "ch7al dyal lwe9t katakhod had l'opération?"
+ },
+ {
+  "id": "anglais_47",
+  "langue": "anglais",
+  "demande": "How long does this operation take?"
+ },
+ {
+  "id": "francais_48",
+  "langue": "francais",
+  "demande": "Désactive le compte de l'ancien employé."
+ },
+ {
+  "id": "darija_arabe_48",
+  "langue": "darija_arabe",
+  "demande": "حبس الكونط ديال الخدام القديم."
+ },
+ {
+  "id": "darija_arabizi_48",
+  "langue": "darija_arabizi",
+  "demande": "7bes compte dyal l'employé l9dim."
+ },
+ {
+  "id": "anglais_48",
+  "langue": "anglais",
+  "demande": "Disable the former employee's account."
+ },
+ {
+  "id": "francais_49",
+  "langue": "francais",
+  "demande": "La connexion internet coupe toutes les dix minutes."
+ },
+ {
+  "id": "darija_arabe_49",
+  "langue": "darija_arabe",
+  "demande": "الكونيكسيون كتقطع كل عشرة دقايق."
+ },
+ {
+  "id": "darija_arabizi_49",
+  "langue": "darija_arabizi",
+  "demande": "connexion kat9te3 kol 3chra d d9ay9."
+ },
+ {
+  "id": "anglais_49",
+  "langue": "anglais",
+  "demande": "The internet connection drops every ten minutes."
+ },
+ {
+  "id": "francais_50",
+  "langue": "francais",
+  "demande": "C'est urgent, les clients attendent une réponse."
+ },
+ {
+  "id": "darija_arabe_50",
+  "langue": "darija_arabe",
+  "demande": "الأمر مستعجل، الزبناء كيتسناو الجواب."
+ },
+ {
+  "id": "darija_arabizi_50",
+  "langue": "darija_arabizi",
+  "demande": "lamr mzreb, les clients kaytsennaw jawab."
+ },
+ {
+  "id": "anglais_50",
+  "langue": "anglais",
+  "demande": "It's urgent, the customers are waiting for an answer."
+ },
+ {
+  "id": "code_11",
+  "langue": "code_python",
+  "demande": "def maximum(valeurs):\n    return max(valeurs, default=None)"
+ },
+ {
+  "id": "code_12",
+  "langue": "code_python",
+  "demande": "def inverser(texte):\n    return texte[::-1]"
+ },
+ {
+  "id": "code_13",
+  "langue": "code_python",
+  "demande": "total = sum(a.prix * a.quantite for a in articles)"
+ },
+ {
+  "id": "code_14",
+  "langue": "code_python",
+  "demande": "for i, nom in enumerate(noms, start=1):\n    print(f\"{i}. {nom}\")"
+ },
+ {
+  "id": "code_15",
+  "langue": "code_python",
+  "demande": "def lire_lignes(chemin):\n    with open(chemin, encoding=\"utf-8\") as f:\n        return f.read().splitlines()"
+ },
+ {
+  "id": "code_16",
+  "langue": "code_python",
+  "demande": "compteur = {}\nfor mot in texte.split():\n    compteur[mot] = compteur.get(mot, 0) + 1"
+ },
+ {
+  "id": "code_17",
+  "langue": "code_python",
+  "demande": "@dataclass\nclass Ticket:\n    id: int\n    titre: str\n    statut: str = \"ouvert\""
+ },
+ {
+  "id": "code_18",
+  "langue": "code_python",
+  "demande": "if __name__ == \"__main__\":\n    main(sys.argv[1:])"
+ },
+ {
+  "id": "code_19",
+  "langue": "code_python",
+  "demande": "resultat = sorted(set(liste), key=liste.index)"
+ },
+ {
+  "id": "code_20",
+  "langue": "code_python",
+  "demande": "async def recuperer(client, url):\n    reponse = await client.get(url)\n    return reponse.json()"
+ },
+ {
+  "id": "code_21",
+  "langue": "code_python",
+  "demande": "def test_division_par_zero():\n    with pytest.raises(ZeroDivisionError):\n        diviser(1, 0)"
+ }
+]

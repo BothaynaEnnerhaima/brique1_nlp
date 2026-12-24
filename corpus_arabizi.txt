@@ -1,0 +1,270 @@
+3afak chouf liya had API, wach kayn chi mochkil ? 3awni 3afak.
+3afak chouf liya had base de données, wach kayn chi mochkil ? 3awni 3afak.
+3afak chouf liya had fonction, wach kayn chi mochkil ? 3awni 3afak.
+3afak chouf liya had serveur, wach kayn chi mochkil ? 3awni 3afak.
+3afak, 3afak chouf liya had bug, wach kayn chi mochkil ?
+3afak, 3afak chouf liya had dossier, wach kayn chi mochkil ? 3awni 3afak.
+3afak, 3afak chouf liya had fichier, wach kayn chi mochkil ? mn fadlk.
+3afak, 3afak chouf liya had tableau, wach kayn chi mochkil ? 3awni 3afak.
+3afak, 3afak chouf liya had test, wach kayn chi mochkil ? mn fadlk.
+3afak, 3lach code katb9a kat3tini nafs l natija ?
+3afak, 3lach fichier katb9a kat3tini nafs l natija ?
+3afak, 3lach fonction katb9a kat3tini nafs l natija ? mn fadlk.
+3afak, 3lach formulaire katb9a kat3tini nafs l natija ?
+3afak, 3lach module katb9a kat3tini nafs l natija ?
+3afak, 3lach serveur katb9a kat3tini nafs l natija ? mn fadlk.
+3afak, daba ghadi nchouf formulaire w nkhbrk ila kan kolchi mzyan. chokran !
+3afak, daba ghadi nchouf module w nkhbrk ila kan kolchi mzyan.
+3afak, dir liya base de données sghir w chre7 liya kifach khdam. mn fadlk.
+3afak, dir liya bug sghir w chre7 liya kifach khdam.
+3afak, had base de données ma khdamch, 3lach kayt3awd nafs l'erreur ? 3awni 3afak.
+3afak, had bug ma khdamch, 3lach kayt3awd nafs l'erreur ?
+3afak, ila kan base de données ma khdamch, jreb t3awd tlanci l tests. mn fadlk.
+3afak, ila kan code ma khdamch, jreb t3awd tlanci l tests. mn fadlk.
+3afak, ila kan fichier ma khdamch, jreb t3awd tlanci l tests. 3awni 3afak.
+3afak, ila kan formulaire ma khdamch, jreb t3awd tlanci l tests.
+3afak, ila kan projet ma khdamch, jreb t3awd tlanci l tests. 3awni 3afak.
+3afak, ila kan script ma khdamch, jreb t3awd tlanci l tests.
+3afak, khassni nchouf bug dyal l khdma qbel l'ghedda.
+3afak, khassni nchouf rapport dyal l khdma qbel l'ghedda.
+3afak, khassni nchouf test dyal l khdma qbel l'ghedda. chokran !
+3afak, kifach nkhdm API jdid b python ? chokran !
+3afak, kifach nkhdm base de données jdid b python ? mn fadlk.
+3afak, kifach nkhdm code jdid b python ?
+3afak, kifach nkhdm script jdid b python ?
+3afak, kifach nkhdm test jdid b python ?
+3afak, ma l9itch formulaire f dossier, fin kayn ? mn fadlk.
+3afak, ma l9itch serveur f dossier, fin kayn ? chokran !
+3afak, ma l9itch tableau f dossier, fin kayn ?
+3afak, ma3rftch kifach nkhdm b had script, 3awni mn fadlk.
+3afak, module dyalna fih bzaf dyal l mochkil, khassna n9ado.
+3afak, mzyan, serveur khdam daba bla mochkil. chokran !
+3afak, serveur dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+3afak, wach kayn chi 7al bach nssa7 formulaire b sor3a ?
+3afak, wach kayn chi 7al bach nssa7 module b sor3a ?
+3afak, wach kayn chi 7al bach nssa7 serveur b sor3a ? mn fadlk.
+3afak, wach khassni nbdl code qbel ma ndir deploy ?
+3afak, wach khassni nbdl formulaire qbel ma ndir deploy ?
+3afak, wach khassni nbdl serveur qbel ma ndir deploy ? 3awni 3afak.
+3afak, wach t9der tchre7 liya had module b darija ?
+3afak, wach t9der tchre7 liya had projet b darija ? 3awni 3afak.
+3afak, wakha, ghadi n3awd nktb fonction b tari9a okhra.
+3afak, wakha, ghadi n3awd nktb rapport b tari9a okhra.
+3lach API katb9a kat3tini nafs l natija ?
+3lach base de données katb9a kat3tini nafs l natija ? 3awni 3afak.
+3lach bug katb9a kat3tini nafs l natija ? 3awni 3afak.
+aPI dyalna fih bzaf dyal l mochkil, khassna n9ado.
+bghit nsal7 base de données dyali, mnin nbda ?
+bghit nsal7 bug dyali, mnin nbda ?
+bghit nsal7 dossier dyali, mnin nbda ?
+bghit nsal7 fichier dyali, mnin nbda ?
+bghit nsal7 fonction dyali, mnin nbda ?
+bghit nsal7 formulaire dyali, mnin nbda ?
+bghit nsal7 projet dyali, mnin nbda ?
+bghit nsal7 rapport dyali, mnin nbda ?
+bghit nsal7 test dyali, mnin nbda ? 3awni 3afak.
+bug dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+chno kaydir had bug ? 3tini chi mital.
+chno kaydir had code ? 3tini chi mital. chokran !
+chno kaydir had projet ? 3tini chi mital. chokran !
+chno kaydir had rapport ? 3tini chi mital.
+chno kaydir had script ? 3tini chi mital.
+chno kaydir had serveur ? 3tini chi mital. mn fadlk.
+chno kaydir had tableau ? 3tini chi mital.
+daba ghadi nchouf base de données w nkhbrk ila kan kolchi mzyan. 3awni 3afak.
+daba ghadi nchouf bug w nkhbrk ila kan kolchi mzyan. 3awni 3afak.
+daba ghadi nchouf code w nkhbrk ila kan kolchi mzyan. chokran !
+daba ghadi nchouf script w nkhbrk ila kan kolchi mzyan. chokran !
+daba ghadi nchouf tableau w nkhbrk ila kan kolchi mzyan.
+dir liya fonction sghir w chre7 liya kifach khdam. mn fadlk.
+dir liya script sghir w chre7 liya kifach khdam.
+dir liya test sghir w chre7 liya kifach khdam. mn fadlk.
+dossier dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+fichier dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+fonction dyalna fih bzaf dyal l mochkil, khassna n9ado.
+had API ma khdamch, 3lach kayt3awd nafs l'erreur ?
+had code ma khdamch, 3lach kayt3awd nafs l'erreur ? chokran !
+had fichier ma khdamch, 3lach kayt3awd nafs l'erreur ?
+had formulaire ma khdamch, 3lach kayt3awd nafs l'erreur ?
+had module ma khdamch, 3lach kayt3awd nafs l'erreur ? mn fadlk.
+had serveur ma khdamch, 3lach kayt3awd nafs l'erreur ?
+had test ma khdamch, 3lach kayt3awd nafs l'erreur ? 3awni 3afak.
+ila kan dossier ma khdamch, jreb t3awd tlanci l tests.
+ila kan serveur ma khdamch, jreb t3awd tlanci l tests. chokran !
+ila kan test ma khdamch, jreb t3awd tlanci l tests.
+khassni nchouf base de données dyal l khdma qbel l'ghedda. chokran !
+khassni nchouf fichier dyal l khdma qbel l'ghedda.
+khassni nchouf fonction dyal l khdma qbel l'ghedda.
+khassni nchouf module dyal l khdma qbel l'ghedda.
+khassni nchouf projet dyal l khdma qbel l'ghedda. 3awni 3afak.
+khassni nchouf tableau dyal l khdma qbel l'ghedda. chokran !
+khouya, 3afak chouf liya had module, wach kayn chi mochkil ? chokran !
+khouya, 3afak chouf liya had projet, wach kayn chi mochkil ? 3awni 3afak.
+khouya, 3lach projet katb9a kat3tini nafs l natija ? chokran !
+khouya, base de données dyalna fih bzaf dyal l mochkil, khassna n9ado.
+khouya, bghit nsal7 code dyali, mnin nbda ?
+khouya, bghit nsal7 module dyali, mnin nbda ? 3awni 3afak.
+khouya, bghit nsal7 tableau dyali, mnin nbda ?
+khouya, chno kaydir had fonction ? 3tini chi mital.
+khouya, chno kaydir had formulaire ? 3tini chi mital. chokran !
+khouya, chno kaydir had test ? 3tini chi mital.
+khouya, daba ghadi nchouf fichier w nkhbrk ila kan kolchi mzyan.
+khouya, daba ghadi nchouf projet w nkhbrk ila kan kolchi mzyan. mn fadlk.
+khouya, dir liya API sghir w chre7 liya kifach khdam. chokran !
+khouya, dir liya module sghir w chre7 liya kifach khdam.
+khouya, dir liya projet sghir w chre7 liya kifach khdam.
+khouya, dir liya rapport sghir w chre7 liya kifach khdam. mn fadlk.
+khouya, dir liya serveur sghir w chre7 liya kifach khdam.
+khouya, formulaire dyalna fih bzaf dyal l mochkil, khassna n9ado.
+khouya, had dossier ma khdamch, 3lach kayt3awd nafs l'erreur ?
+khouya, had fonction ma khdamch, 3lach kayt3awd nafs l'erreur ?
+khouya, had projet ma khdamch, 3lach kayt3awd nafs l'erreur ?
+khouya, had script ma khdamch, 3lach kayt3awd nafs l'erreur ?
+khouya, kifach nkhdm formulaire jdid b python ? mn fadlk.
+khouya, ma l9itch API f dossier, fin kayn ? chokran !
+khouya, ma l9itch bug f dossier, fin kayn ? mn fadlk.
+khouya, ma l9itch fichier f dossier, fin kayn ? 3awni 3afak.
+khouya, ma l9itch module f dossier, fin kayn ? 3awni 3afak.
+khouya, ma l9itch projet f dossier, fin kayn ? mn fadlk.
+khouya, ma l9itch rapport f dossier, fin kayn ?
+khouya, ma3rftch kifach nkhdm b had module, 3awni mn fadlk. mn fadlk.
+khouya, mzyan, bug khdam daba bla mochkil. mn fadlk.
+khouya, mzyan, dossier khdam daba bla mochkil. mn fadlk.
+khouya, mzyan, projet khdam daba bla mochkil. mn fadlk.
+khouya, mzyan, test khdam daba bla mochkil. 3awni 3afak.
+khouya, wach kayn chi 7al bach nssa7 bug b sor3a ?
+khouya, wach kayn chi 7al bach nssa7 code b sor3a ? mn fadlk.
+khouya, wach kayn chi 7al bach nssa7 dossier b sor3a ?
+khouya, wach kayn chi 7al bach nssa7 script b sor3a ?
+khouya, wach khassni nbdl fonction qbel ma ndir deploy ? 3awni 3afak.
+khouya, wach t9der tchre7 liya had test b darija ? mn fadlk.
+khouya, wakha, ghadi n3awd nktb API b tari9a okhra.
+khouya, wakha, ghadi n3awd nktb code b tari9a okhra.
+khouya, wakha, ghadi n3awd nktb script b tari9a okhra. chokran !
+kifach nkhdm bug jdid b python ?
+kifach nkhdm dossier jdid b python ?
+kifach nkhdm module jdid b python ? 3awni 3afak.
+kifach nkhdm projet jdid b python ? mn fadlk.
+kifach nkhdm tableau jdid b python ? mn fadlk.
+ma l9itch base de données f dossier, fin kayn ?
+ma l9itch dossier f dossier, fin kayn ?
+ma l9itch test f dossier, fin kayn ? 3awni 3afak.
+ma3rftch kifach nkhdm b had API, 3awni mn fadlk. chokran !
+ma3rftch kifach nkhdm b had base de données, 3awni mn fadlk.
+ma3rftch kifach nkhdm b had code, 3awni mn fadlk.
+ma3rftch kifach nkhdm b had formulaire, 3awni mn fadlk.
+ma3rftch kifach nkhdm b had projet, 3awni mn fadlk. 3awni 3afak.
+ma3rftch kifach nkhdm b had rapport, 3awni mn fadlk. 3awni 3afak.
+ma3rftch kifach nkhdm b had serveur, 3awni mn fadlk.
+mzyan, code khdam daba bla mochkil.
+mzyan, module khdam daba bla mochkil.
+mzyan, rapport khdam daba bla mochkil.
+mzyan, script khdam daba bla mochkil. 3awni 3afak.
+projet dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+salam, 3afak chouf liya had code, wach kayn chi mochkil ? chokran !
+salam, 3afak chouf liya had rapport, wach kayn chi mochkil ?
+salam, bghit nsal7 script dyali, mnin nbda ?
+salam, bghit nsal7 serveur dyali, mnin nbda ?
+salam, chno kaydir had API ? 3tini chi mital. chokran !
+salam, chno kaydir had dossier ? 3tini chi mital.
+salam, chno kaydir had fichier ? 3tini chi mital. mn fadlk.
+salam, chno kaydir had module ? 3tini chi mital.
+salam, code dyalna fih bzaf dyal l mochkil, khassna n9ado. mn fadlk.
+salam, daba ghadi nchouf dossier w nkhbrk ila kan kolchi mzyan.
+salam, dir liya dossier sghir w chre7 liya kifach khdam. 3awni 3afak.
+salam, had rapport ma khdamch, 3lach kayt3awd nafs l'erreur ?
+salam, ila kan API ma khdamch, jreb t3awd tlanci l tests. 3awni 3afak.
+salam, ila kan bug ma khdamch, jreb t3awd tlanci l tests.
+salam, ila kan tableau ma khdamch, jreb t3awd tlanci l tests.
+salam, khassni nchouf code dyal l khdma qbel l'ghedda.
+salam, khassni nchouf formulaire dyal l khdma qbel l'ghedda.
+salam, kifach nkhdm fichier jdid b python ? mn fadlk.
+salam, kifach nkhdm fonction jdid b python ?
+salam, ma l9itch fonction f dossier, fin kayn ? 3awni 3afak.
+salam, ma3rftch kifach nkhdm b had dossier, 3awni mn fadlk. 3awni 3afak.
+salam, ma3rftch kifach nkhdm b had fichier, 3awni mn fadlk. chokran !
+salam, ma3rftch kifach nkhdm b had fonction, 3awni mn fadlk. chokran !
+salam, ma3rftch kifach nkhdm b had test, 3awni mn fadlk. mn fadlk.
+salam, mzyan, fichier khdam daba bla mochkil. mn fadlk.
+salam, mzyan, tableau khdam daba bla mochkil.
+salam, tableau dyalna fih bzaf dyal l mochkil, khassna n9ado. 3awni 3afak.
+salam, test dyalna fih bzaf dyal l mochkil, khassna n9ado. mn fadlk.
+salam, wach kayn chi 7al bach nssa7 tableau b sor3a ?
+salam, wach khassni nbdl bug qbel ma ndir deploy ?
+salam, wach khassni nbdl fichier qbel ma ndir deploy ? 3awni 3afak.
+salam, wach t9der tchre7 liya had code b darija ?
+salam, wach t9der tchre7 liya had dossier b darija ? mn fadlk.
+salam, wach t9der tchre7 liya had fichier b darija ?
+salam, wach t9der tchre7 liya had script b darija ? 3awni 3afak.
+salam, wach t9der tchre7 liya had tableau b darija ?
+salam, wakha, ghadi n3awd nktb bug b tari9a okhra.
+salam, wakha, ghadi n3awd nktb dossier b tari9a okhra.
+salam, wakha, ghadi n3awd nktb module b tari9a okhra.
+script dyalna fih bzaf dyal l mochkil, khassna n9ado. chokran !
+wach kayn chi 7al bach nssa7 base de données b sor3a ?
+wach kayn chi 7al bach nssa7 fichier b sor3a ?
+wach kayn chi 7al bach nssa7 projet b sor3a ?
+wach kayn chi 7al bach nssa7 rapport b sor3a ? mn fadlk.
+wach kayn chi 7al bach nssa7 test b sor3a ?
+wach khassni nbdl API qbel ma ndir deploy ?
+wach khassni nbdl base de données qbel ma ndir deploy ?
+wach khassni nbdl dossier qbel ma ndir deploy ? 3awni 3afak.
+wach khassni nbdl projet qbel ma ndir deploy ?
+wach khassni nbdl rapport qbel ma ndir deploy ?
+wach khassni nbdl script qbel ma ndir deploy ? 3awni 3afak.
+wach khassni nbdl tableau qbel ma ndir deploy ?
+wach t9der tchre7 liya had API b darija ?
+wach t9der tchre7 liya had base de données b darija ?
+wach t9der tchre7 liya had bug b darija ? chokran !
+wach t9der tchre7 liya had rapport b darija ? chokran !
+wakha, 3afak chouf liya had formulaire, wach kayn chi mochkil ? chokran !
+wakha, 3afak chouf liya had script, wach kayn chi mochkil ? chokran !
+wakha, 3lach dossier katb9a kat3tini nafs l natija ? 3awni 3afak.
+wakha, 3lach rapport katb9a kat3tini nafs l natija ?
+wakha, 3lach script katb9a kat3tini nafs l natija ?
+wakha, 3lach tableau katb9a kat3tini nafs l natija ?
+wakha, 3lach test katb9a kat3tini nafs l natija ?
+wakha, bghit nsal7 API dyali, mnin nbda ? 3awni 3afak.
+wakha, chno kaydir had base de données ? 3tini chi mital. mn fadlk.
+wakha, daba ghadi nchouf API w nkhbrk ila kan kolchi mzyan.
+wakha, daba ghadi nchouf fonction w nkhbrk ila kan kolchi mzyan.
+wakha, daba ghadi nchouf rapport w nkhbrk ila kan kolchi mzyan. chokran !
+wakha, daba ghadi nchouf serveur w nkhbrk ila kan kolchi mzyan. 3awni 3afak.
+wakha, daba ghadi nchouf test w nkhbrk ila kan kolchi mzyan.
+wakha, dir liya code sghir w chre7 liya kifach khdam. chokran !
+wakha, dir liya fichier sghir w chre7 liya kifach khdam. 3awni 3afak.
+wakha, dir liya formulaire sghir w chre7 liya kifach khdam. mn fadlk.
+wakha, dir liya tableau sghir w chre7 liya kifach khdam. mn fadlk.
+wakha, ghadi n3awd nktb base de données b tari9a okhra. chokran !
+wakha, ghadi n3awd nktb fichier b tari9a okhra.
+wakha, ghadi n3awd nktb projet b tari9a okhra. 3awni 3afak.
+wakha, ghadi n3awd nktb serveur b tari9a okhra. mn fadlk.
+wakha, ghadi n3awd nktb tableau b tari9a okhra. 3awni 3afak.
+wakha, ghadi n3awd nktb test b tari9a okhra. chokran !
+wakha, had tableau ma khdamch, 3lach kayt3awd nafs l'erreur ?
+wakha, ila kan fonction ma khdamch, jreb t3awd tlanci l tests. mn fadlk.
+wakha, ila kan module ma khdamch, jreb t3awd tlanci l tests.
+wakha, ila kan rapport ma khdamch, jreb t3awd tlanci l tests.
+wakha, khassni nchouf API dyal l khdma qbel l'ghedda.
+wakha, khassni nchouf dossier dyal l khdma qbel l'ghedda. mn fadlk.
+wakha, khassni nchouf script dyal l khdma qbel l'ghedda. 3awni 3afak.
+wakha, khassni nchouf serveur dyal l khdma qbel l'ghedda. 3awni 3afak.
+wakha, kifach nkhdm rapport jdid b python ?
+wakha, kifach nkhdm serveur jdid b python ?
+wakha, ma l9itch code f dossier, fin kayn ?
+wakha, ma l9itch script f dossier, fin kayn ?
+wakha, ma3rftch kifach nkhdm b had bug, 3awni mn fadlk.
+wakha, ma3rftch kifach nkhdm b had tableau, 3awni mn fadlk.
+wakha, mzyan, API khdam daba bla mochkil.
+wakha, mzyan, base de données khdam daba bla mochkil.
+wakha, mzyan, fonction khdam daba bla mochkil. mn fadlk.
+wakha, mzyan, formulaire khdam daba bla mochkil.
+wakha, rapport dyalna fih bzaf dyal l mochkil, khassna n9ado.
+wakha, wach kayn chi 7al bach nssa7 API b sor3a ?
+wakha, wach kayn chi 7al bach nssa7 fonction b sor3a ? mn fadlk.
+wakha, wach khassni nbdl module qbel ma ndir deploy ? 3awni 3afak.
+wakha, wach khassni nbdl test qbel ma ndir deploy ? chokran !
+wakha, wach t9der tchre7 liya had fonction b darija ?
+wakha, wach t9der tchre7 liya had formulaire b darija ?
+wakha, wach t9der tchre7 liya had serveur b darija ?
+wakha, wakha, ghadi n3awd nktb formulaire b tari9a okhra.

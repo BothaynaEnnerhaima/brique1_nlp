@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.colabsync/
+tmp_*/
+*.safetensors
+moteur_darija*/
+lora_*/
