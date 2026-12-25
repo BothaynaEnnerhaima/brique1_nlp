@@ -1,0 +1,11 @@
+{
+  "base": {
+    "code_python": {
+      "n_textes": 21,
+      "ppl_par_mot": 36.01,
+      "bits_par_caractere": 0.762,
+      "ppl_par_token": 6.37,
+      "tokens_par_mot": 1.935
+    }
+  }
+}
