@@ -77,6 +77,11 @@ def canonicaliser_darija(texte: str) -> str:
     lignes = []
     for ligne in texte.splitlines(keepends=True):
         if not _LIGNE_CODE_RE.match(ligne):
+            # Conserver le verbe anglais et les graphies ambigues hors contexte.
+            ligne = re.sub(
+                r"\b[Ww]ash(?=\s+(?:kayn[ae]?|had|t9der|bghiti|kifash|kifach|n9der|ghadi|kat\w+|nta|nti|chi)\b)",
+                "wach", ligne,
+            )
             morceaux = re.split(r"(\x00\d+\x00)", ligne)
             ligne = "".join(
                 p if p.startswith("\x00") else _MOT_RE.sub(lambda m: _plier_mot(m.group(0)), p)

@@ -54,7 +54,11 @@ def textes_figes() -> dict[str, list[str]]:
     for it in charger_jeu(DOSSIER / "jeu_test.json"):
         if it["langue"] in ("fr", "ar"):
             textes.setdefault(it["langue"], []).append(sans_code(it["demande"]).strip())
-    textes["code_python"] = [f.read_text(encoding="utf-8")[:2000] for f in sorted(DOSSIER.glob("*.py"))]
+    # Corpus fixe, identique pour les deux moteurs, sans les scripts en evolution.
+    mesure = json.loads((DOSSIER / "jeu_mesure.json").read_text(encoding="utf-8"))
+    textes["code_python"] = [x["demande"] for x in mesure if x["langue"] == "code_python"]
+    if not textes["code_python"]:
+        raise ValueError("Corpus Python vide")
     return textes
 
 
@@ -85,6 +89,8 @@ def main() -> None:
             res["fertilite"][lg] = round(sum(len(tok.encode(x, add_special_tokens=False)) for x in prets) / mots, 4)
             res["bits_par_octet"][lg] = bits_par_octet(model, tok, t, prep)
             res["perplexite"][lg] = perplexite_par_mot(model, tok, prets)
+            if lg == "code_python" and res["perplexite"][lg]["n_textes"] != len(t):
+                raise ValueError("Perplexite Python incomplete : verifier les longueurs")
         del model
         gc.collect()
         torch.cuda.empty_cache()

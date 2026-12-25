@@ -41,7 +41,7 @@ def test_canonicaliser_darija_protege_code_et_chemins() -> None:
         "w test_validation.py m3a getTicketById w USE_MOCKS ?"
     )
     sortie = canonicaliser_darija(entree)
-    assert sortie.startswith("wash t9der tchouf `cloturer_ticket`")
+    assert sortie.startswith("wach t9der tchouf `cloturer_ticket`")
     assert "tickets/validation.py" in sortie
     assert "test_validation.py" in sortie
     assert "getTicketById" in sortie
@@ -59,7 +59,7 @@ def test_canonicaliser_darija_protege_bloc_code_python() -> None:
         "chokrane bezzaf!"
     )
     sortie = canonicaliser_darija(texte)
-    assert "salam wash had l code mzyan:" in sortie
+    assert "salam wach had l code mzyan:" in sortie
     assert "def wash_flag(kifash: str) -> str:" in sortie
     assert "    # comment salammmm" in sortie
     assert "    return 'moshkil'" in sortie
@@ -75,7 +75,7 @@ def test_preprocess_contrat_formats_txt() -> None:
     res = preprocess("dÃ©pÃ´t : wash kifash `cloturer_ticket` ?")
     assert set(res.keys()) == {"texte_propre", "texte_canonicalise", "fertilite_estimee"}
     assert "dépôt" in res["texte_propre"]
-    assert "wash kifach `cloturer_ticket`" in res["texte_canonicalise"]
+    assert "wach kifach `cloturer_ticket`" in res["texte_canonicalise"]
     assert isinstance(res["fertilite_estimee"], float)
     assert res["fertilite_estimee"] > 0.0
 

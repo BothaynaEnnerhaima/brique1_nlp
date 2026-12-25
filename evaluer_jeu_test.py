@@ -261,7 +261,7 @@ def evaluer_tests(tests_gen: str, juste: str, faux: str, nom: str, timeout: int 
             return res.returncode
 
     try:
-        return (_rc(juste) == 0, _rc(faux) != 0)
+        return (_rc(juste) == 0, _rc(faux) == 1)
     except subprocess.TimeoutExpired:
         return (False, False)
 

@@ -222,7 +222,7 @@ def tester_suite_pytest_mutation(
     try:
         rc_bon = _run_case(code_bon)
         rc_bug = _run_case(code_bug)
-        return rc_bon == 0 and rc_bug != 0
+        return rc_bon == 0 and rc_bug == 1
     except subprocess.TimeoutExpired:
         return False
 
@@ -230,8 +230,6 @@ def tester_suite_pytest_mutation(
 def valider_json_agent(texte: str) -> bool:
     """Vérifie que la sortie respecte strictement le schéma JSON agent de la Brique 4."""
     brut = texte.strip()
-    if brut.startswith("```"):
-        brut = re.sub(r"^```(?:json)?\s*|\s*```$", "", brut, flags=re.IGNORECASE).strip()
     try:
         obj = json.loads(brut)
     except json.JSONDecodeError:
